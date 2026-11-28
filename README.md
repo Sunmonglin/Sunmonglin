@@ -18,7 +18,6 @@
 
 ---
 
----
 
 ###  CORE_MODULES // 核心技能矩阵
 
@@ -37,7 +36,7 @@
 **▸ 运维 & 工具**
 
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/> <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/> <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white"/> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
----
+
 
 ###  CONTRIBUTION_CALENDAR // 贡献日历
 

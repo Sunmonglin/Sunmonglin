@@ -42,9 +42,7 @@
 ###  CONTRIBUTION_CALENDAR // 贡献日历
 
 <div align="center">
-**profile-night-rainbow（夜景彩虹渐变）**
 <img src="https://raw.githubusercontent.com/Sunmonglin/Sunmonglin/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%"/>
-
 
 ---
 

@@ -12,27 +12,16 @@
 
 ---
 
-### TERMINAL_ACCESS // 终端访问
+### GLOBAL_CONTRIBUTION // 全球贡献节点
 
-```bash
-> ssh root@neo-hainan-server
-> Password: ********
-> Access Granted. Welcome back, Operator.
+<div align="center">
 
-┌──(sunmonglin㉿cyberpunk)-[~]
-└─ $  whoami
-> Developer exploring AI, Web3 and Cyber Security.
+<!-- 3D 地球访客图 -->
+<img src="https://visitor-badge.laobi.icu/badge?page_id=Sunmonglin.Sunmonglin&style=for-the-badge&color=00f3ff" alt="visitors"/>
 
-┌──(sunmonglin㉿cyberpunk)-[~]
-└─ $  cat ./skills.json
-{
-  "Languages": ["Python", "JavaScript", "TypeScript"],
-  "Frontend": ["React", "Vue", "TailwindCSS"],
-  "Backend": ["Node.js", "Django", "FastAPI"],
-  "Database": ["PostgreSQL", "MongoDB", "Redis"],
-  "DevOps": ["Docker", "GitHub Actions"]
-}
+<br><br>
 
+<!-- 贡献热力图（带霓虹配色） -->
+<img src="https://ghchart.rshah.org/00f3ff-ff003c-00ff9d-Sunmonglin" width="100%" alt="Sunmonglin's GitHub Chart"/>
 
-
-
+</div>

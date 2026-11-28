@@ -25,3 +25,12 @@
 <img src="https://ghchart.rshah.org/00f3ff-ff003c-00ff9d-Sunmonglin" width="100%" alt="Sunmonglin's GitHub Chart"/>
 
 </div>
+### NEURAL_NETWORK_STATS // 神经数据统计
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Sunmonglin&show_icons=true&theme=transparent&hide_border=true&title_color=00f3ff&icon_color=ff003c&text_color=ffffff&ring_color=00ff9d&count_private=true" width="48%"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sunmonglin&layout=compact&theme=transparent&hide_border=true&title_color=00f3ff&text_color=ffffff&langs_count=8" width="48%"/>
+
+</div>

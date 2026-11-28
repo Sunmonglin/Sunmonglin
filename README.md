@@ -46,38 +46,9 @@
 ###  CONTRIBUTION_CALENDAR // 贡献日历（主题预览）
 
 <div align="center">
-
-**1. profile-gitblock（立体方块堆叠）**
-<img src="https://raw.githubusercontent.com/Sunmonglin/Sunmonglin/main/profile-3d-contrib/profile-gitblock.svg" width="100%"/>
-
-**2. profile-green（经典绿格子）**
-<img src="https://raw.githubusercontent.com/Sunmonglin/Sunmonglin/main/profile-3d-contrib/profile-green.svg" width="100%"/>
-
-**3. profile-green-animate（绿格子 + 生长动画）**
-<img src="https://raw.githubusercontent.com/Sunmonglin/Sunmonglin/main/profile-3d-contrib/profile-green-animate.svg" width="100%"/>
-
-**4. profile-night-green（夜景绿格子）**
-<img src="https://raw.githubusercontent.com/Sunmonglin/Sunmonglin/main/profile-3d-contrib/profile-night-green.svg" width="100%"/>
-
-**5. profile-night-rainbow（夜景彩虹渐变）**
+**profile-night-rainbow（夜景彩虹渐变）**
 <img src="https://raw.githubusercontent.com/Sunmonglin/Sunmonglin/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%"/>
 
-**6. profile-night-view（夜景深蓝底）**
-<img src="https://raw.githubusercontent.com/Sunmonglin/Sunmonglin/main/profile-3d-contrib/profile-night-view.svg" width="100%"/>
-
-**7. profile-season（季节变色）**
-<img src="https://raw.githubusercontent.com/Sunmonglin/Sunmonglin/main/profile-3d-contrib/profile-season.svg" width="100%"/>
-
-**8. profile-season-animate（季节变色 + 动画）**
-<img src="https://raw.githubusercontent.com/Sunmonglin/Sunmonglin/main/profile-3d-contrib/profile-season-animate.svg" width="100%"/>
-
-**9. profile-south-season（南半球季节）**
-<img src="https://raw.githubusercontent.com/Sunmonglin/Sunmonglin/main/profile-3d-contrib/profile-south-season.svg" width="100%"/>
-
-**10. profile-south-season-animate（南半球季节 + 动画）**
-<img src="https://raw.githubusercontent.com/Sunmonglin/Sunmonglin/main/profile-3d-contrib/profile-south-season-animate.svg" width="100%"/>
-
-</div>
 
 ---
 

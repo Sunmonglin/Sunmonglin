@@ -45,7 +45,7 @@
 <div align="center">
 
 <!-- 3D 贡献日历（赛博朋克霓虹配色） -->
-<img src="./profile-3d-contrib/profile-glow-rainbow.svg" width="100%"/>
+<img src="./profile-3d-contrib/profile-sideways-green.svg" width="100%"/>
 </div>
 
 ---

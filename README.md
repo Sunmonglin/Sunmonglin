@@ -1,36 +1,32 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=35&duration=3000&pause=1000&color=00F3FF&center=true&vCenter=true&width=600&lines=SYSTEM+ONLINE...;HELLO+WORLD%2C+I+AM+SUNMONGLIN;CYBERPUNK+DEVELOPER" alt="Typing SVG" />
+<!-- 动态流光 Banner -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://ascii.rest/banner/sunmonglin.dark.svg">
+  <img alt="sunmonglin" src="https://ascii.rest/banner/sunmonglin.svg" width="600">
+</picture>
 
 <br>
 
-<img src="https://img.shields.io/badge/STATUS-AVAILABLE_FOR_HIRE-00ff9d?style=for-the-badge&logo=rocket&logoColor=black"/>
-<img src="https://img.shields.io/badge/CODE-CLEAN_AND_MEAN-ff003c?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/CAFFEINE_LEVEL-99.9%25-00f3ff?style=for-the-badge&logo=coffee&logoColor=black"/>
+<!-- 系统状态栏 -->
+<a href="#"><img src="https://img.shields.io/badge/STATUS-ONLINE-00ff9d?style=for-the-badge&logo=googlechat&logoColor=black"/></a>
+<a href="#"><img src="https://img.shields.io/badge/LOCATION-HAINAN_CHINA-00f3ff?style=for-the-badge&logo=googlemaps&logoColor=black"/></a>
+<a href="#"><img src="https://img.shields.io/badge/EDUCATION-UNDERGRADUATE-ff003c?style=for-the-badge&logo=university&logoColor=white"/></a>
+<a href="#"><img src="https://komarev.com/ghpvc/?username=Sunmonglin&style=for-the-badge&color=ff003c&label=PROFILE+VIEWS"/></a>
 
 </div>
 
 ---
 
-### GLOBAL_CONTRIBUTION // 全球贡献节点
+###  SYSTEM_PROFILE // 系统档案
 
-<div align="center">
+```bash
+┌──(sunmonglin㉿cyberpunk)-[~]
+└─ $  cat ./profile.txt
+> NAME     : Sunmonglin
+> ROLE     : Full Stack Developer & Cyber Security Enthusiast
+> LOCATION : Hainan, China (Node: Neo-Hainan)
+> LANGUAGE : Python, JavaScript, TypeScript, Go
+> INTEREST : AI, Web3, Blockchain, Reverse Engineering
+> CURRENT  : Building cool stuff and breaking things (ethically).
 
-<!-- 3D 地球访客图 -->
-<img src="https://visitor-badge.laobi.icu/badge?page_id=Sunmonglin.Sunmonglin&style=for-the-badge&color=00f3ff" alt="visitors"/>
-
-<br><br>
-
-<!-- 贡献热力图（带霓虹配色） -->
-<img src="https://ghchart.rshah.org/00f3ff-ff003c-00ff9d-Sunmonglin" width="100%" alt="Sunmonglin's GitHub Chart"/>
-
-</div>
-### NEURAL_NETWORK_STATS // 神经数据统计
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Sunmonglin&show_icons=true&theme=transparent&hide_border=true&title_color=00f3ff&icon_color=ff003c&text_color=ffffff&ring_color=00ff9d&count_private=true" width="48%"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sunmonglin&layout=compact&theme=transparent&hide_border=true&title_color=00f3ff&text_color=ffffff&langs_count=8" width="48%"/>
-
-</div>
